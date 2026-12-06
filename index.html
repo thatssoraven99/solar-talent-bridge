@@ -76,6 +76,11 @@ input,select,textarea{width:100%;font:16px 'Inter Tight',Arial;color:var(--ink);
 .row2{display:grid;gap:12px;grid-template-columns:1fr 1fr}
 .thanks{background:var(--lime);color:#121a15;border-radius:26px;padding:26px}
 .note{font-size:13px;color:var(--soft)}
+.quote{border-left:3px solid var(--lime);padding:6px 0 6px 18px;margin:0 0 18px;font-size:19px;font-weight:300;font-style:italic}
+.quote cite{display:block;font-style:normal;font-size:13px;color:var(--soft);margin-top:6px}
+.hmw{margin-top:28px;background:var(--green);color:#fff;border-radius:22px;padding:22px 24px}
+.hmw p{margin:6px 0 0;font-size:clamp(20px,2.2vw,26px);font-weight:300;line-height:1.35}
+.hmw .pill{color:#eef3e8;border-color:rgba(255,255,255,.4)}
 footer{padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
 @media(max-width:760px){nav .links{display:none}.row2{grid-template-columns:1fr}.big{display:none}.stat b{font-size:28px;white-space:nowrap}}
 </style>
@@ -112,7 +117,7 @@ footer{padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid 
     <p class="big" aria-hidden="true">SOLAR</p>
     <nav class="glass" aria-label="Main">
       <span class="logo"><i></i>Talent Bridge</span>
-      <span class="links"><a href="#why">Why</a><a href="#programs">Programs</a><a href="#how">How it works</a><a href="#challenge">Challenge</a></span>
+      <span class="links"><a href="#problem">Problem</a><a href="#why">Why</a><a href="#programs">Programs</a><a href="#how">How it works</a><a href="#challenge">Challenge</a></span>
       <a class="btn dark" href="#join">Get started</a>
     </nav>
     <div class="hbody">
@@ -129,6 +134,15 @@ footer{padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid 
     </div>
   </div>
 </header>
+
+<section class="pad" id="problem"><div class="wrap ed">
+  <div><span class="pill">The problem we solved</span><h2 style="margin-top:16px">The training exists. Employers just aren’t walking in.</h2><p class="lede">At Philly GovJam 2026, we studied a small Philly solar employer. Philly already has solar training programs and a partnership liaison. The real gap is <b>awareness and willingness</b>: employers don’t know these programs exist, or don’t trust them enough to try.</p></div>
+  <div>
+    <p class="quote">“As an owner, I have very limited time and sometimes resources to look through and find the correct person for the company.”<cite>Solar company owner, GovJam 2026 research interview</cite></p>
+    <p class="quote">“What adds real value to my company is if these people also know how to be personable, represent the company, all the soft skills, be a good team player.”<cite>Solar company owner, GovJam 2026 research interview</cite></p>
+    <div class="hmw"><span class="pill">Our question</span><p>How might we help small solar employers see, trust and use the trained talent Philly programs already produce?</p></div>
+  </div>
+</div></section>
 
 <section class="pad" id="why"><div class="wrap ed">
   <div><span class="pill">Why employers wait</span><h2 style="margin-top:16px">Worried about hiring? We heard you.</h2><p class="lede">Small employers told us the same five things. Each one already has an answer.</p></div>
