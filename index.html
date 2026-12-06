@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Philly Solar Talent Bridge: helping small solar employers meet job-ready graduates from Philly training programs. GovJam 2026 prototype.">
+<style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Philly Solar Talent Bridge</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: editorial, airy energy-brand landing (inspo: Solarsphere, Verden, Helyx)
+   IDEA green Philly at golden hour seen through glass: the talent is already here
+   PICTURE full-bleed SVG landscape + rowhouse rooftops with panels, giant translucent SOLAR word, glass frame
+   COLOUR deep green, mist white, lime accent #d4f25a, translucent white glass
+   TYPE Inter Tight 200 editorial display + 800 bold headline + 300 body
+   LAYOUT glass frame hero; editorial two-column sections, numbered lists, glass cards on green band */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f3,#0f1512);--ink:light-dark(#121a15,#eef3ee);--soft:light-dark(#56615a,#aab7ae);--line:light-dark(#dde3dc,#26312b);--lime:#d4f25a;--green:#173a2a;--glass:rgba(255,255,255,.18);--gl:rgba(255,255,255,.38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Inter Tight',Arial,sans-serif;font-weight:300;overflow-x:clip}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;letter-spacing:-.03em}
+h2{font-weight:200;font-size:clamp(34px,4.6vw,58px);line-height:1.02}
+h3{font-weight:500;font-size:19px;letter-spacing:-.01em}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2px var(--green)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#121a15;font:700 15px 'Inter Tight';padding:13px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;min-height:48px}
+.btn.dark{background:#121a15;color:#fff}
+.glass{background:var(--glass);border:1px solid var(--gl);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2)}
+.hero{position:relative;min-height:clamp(620px,100svh,900px);color:#fff;overflow:hidden;isolation:isolate;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.frame{position:relative;margin:18px auto 0;max-width:1240px;border-radius:30px;min-height:clamp(560px,88svh,820px);display:flex;flex-direction:column;padding:14px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.06)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-radius:18px;padding:10px 10px 10px 18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+.logo i{width:26px;height:26px;border-radius:50%;background:var(--lime);box-shadow:inset 0 0 0 6px #121a15}
+nav .links{display:flex;gap:24px;font-size:15px;font-weight:500}
+nav .links a{color:#fff;text-decoration:none}
+.big{position:absolute;left:0;right:0;top:15%;text-align:center;font-weight:800;font-size:clamp(90px,21vw,300px);line-height:.8;letter-spacing:-.04em;color:rgba(255,255,255,.34);pointer-events:none;-webkit-text-stroke:1px rgba(255,255,255,.4)}
+.hbody{margin-top:auto;display:grid;gap:20px;padding:clamp(14px,3vw,34px)}
+@media(min-width:900px){.hbody{grid-template-columns:1.25fr 1fr;align-items:end}}
+.hbody h1{font-weight:800;font-size:clamp(40px,5.6vw,74px);line-height:1}
+.hbody p{max-width:46ch;margin:14px 0 22px;color:#eef3e8}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{border-radius:22px;padding:18px;text-align:center}
+.stat b{display:block;font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1}
+.stat span{font-size:15px;color:#f1f5ea}
+.stat.wide{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:14px;font-weight:500}
+.stat.wide i{width:10px;height:10px;border-radius:50%;background:var(--lime)}
+section{padding-block:clamp(56px,8vw,112px)}
+.ed{display:grid;gap:24px}
+@media(min-width:900px){.ed{grid-template-columns:.9fr 1.3fr;gap:56px}}
+.lede{color:var(--soft);font-size:19px;max-width:52ch;margin:16px 0 0}
+.list{border-top:1px solid var(--line)}
+.li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.li b{font-weight:200;font-size:30px;line-height:1;color:var(--soft)}
+.li p{margin:4px 0 0;color:var(--soft)}
+.band{background:linear-gradient(160deg,#173a2a,#2d6a3e 55%,#8db34a);color:#fff;border-radius:32px;padding:clamp(24px,5vw,56px);position:relative;overflow:hidden}
+.band .lede{color:#dbe8d4}
+.band .pill{color:#eef3e8;border-color:rgba(255,255,255,.4)}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:30px}
+.pc{border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.pc .who{font-size:14px;font-weight:500;color:var(--lime)}
+.pc ul{margin:0;padding-left:18px;color:#eef3e8;font-size:15px}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid var(--line)}
+.st{padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.st b{display:block;font-weight:200;font-size:56px;line-height:1;margin-bottom:10px}
+.st p{margin:6px 0 0;color:var(--soft)}
+.chal{display:grid;gap:28px}
+@media(min-width:900px){.chal{grid-template-columns:1fr 1fr;align-items:center}}
+.tcard{background:var(--lime);color:#121a15;border-radius:26px;padding:28px}
+.tcard .lbl{font-size:12px;font-weight:700;letter-spacing:.12em}
+.tcard h3{font-size:clamp(24px,2.6vw,32px);font-weight:500;margin:10px 0 14px;letter-spacing:-.02em}
+.tcard p{margin:0 0 8px}
+form{border-radius:26px;padding:24px;display:grid;gap:12px;background:light-dark(#fff,#16201b);border:1px solid var(--line)}
+label{font-weight:500;font-size:14px}
+input,select,textarea{width:100%;font:16px 'Inter Tight',Arial;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:4px}
+.row2{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.thanks{background:var(--lime);color:#121a15;border-radius:26px;padding:26px}
+.note{font-size:13px;color:var(--soft)}
+footer{padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+@media(max-width:760px){nav .links{display:none}.row2{grid-template-columns:1fr}.big{top:20%}}
+</style>
+</head><body>
+
+<header class="hero pad">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb4b0"/><stop offset=".5" stop-color="#dfe3d2"/><stop offset="1" stop-color="#f3e3b8"/></linearGradient>
+      <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8f6a"/><stop offset="1" stop-color="#3f6040"/></linearGradient>
+      <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d7a45"/><stop offset="1" stop-color="#244a2c"/></linearGradient>
+      <linearGradient id="pvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22385c"/><stop offset=".7" stop-color="#4f6d9c"/><stop offset="1" stop-color="#dfe8f2"/></linearGradient>
+      <pattern id="pv" width="26" height="16" patternUnits="userSpaceOnUse"><rect width="26" height="16" fill="url(#pvg)"/><path d="M0 0H26M0 0V16" stroke="#e8eef6" stroke-opacity=".5" stroke-width="1"/></pattern>
+      <pattern id="field" width="60" height="14" patternUnits="userSpaceOnUse"><rect width="60" height="14" fill="#5f8a4c"/><rect width="60" height="6" fill="#77a056"/></pattern>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <ellipse cx="1050" cy="300" rx="420" ry="90" fill="#fff" opacity=".35"/>
+    <ellipse cx="300" cy="360" rx="380" ry="70" fill="#fff" opacity=".3"/>
+    <path d="M0 480 Q200 400 420 450 T860 430 T1440 440 V900 H0z" fill="url(#h1)"/>
+    <ellipse cx="760" cy="470" rx="560" ry="40" fill="#fff" opacity=".35"/>
+    <path d="M0 560 Q300 500 640 540 T1440 520 V900 H0z" fill="url(#h2)"/>
+    <path d="M120 640 L620 560 L1300 610 L780 720z" fill="url(#field)" opacity=".85"/>
+    <g>
+      <rect x="0" y="700" width="1440" height="200" fill="#7c3a26"/>
+      <g fill="#8f452d"><rect x="0" y="700" width="240" height="200"/><rect x="480" y="700" width="240" height="200"/><rect x="960" y="700" width="240" height="200"/></g>
+      <rect x="0" y="692" width="1440" height="10" fill="#2a1610"/>
+      <g fill="#2a1712"><rect x="40" y="740" width="44" height="60"/><rect x="150" y="740" width="44" height="60"/><rect x="280" y="740" width="44" height="60"/><rect x="390" y="740" width="44" height="60"/><rect x="520" y="740" width="44" height="60"/><rect x="630" y="740" width="44" height="60"/><rect x="760" y="740" width="44" height="60"/><rect x="870" y="740" width="44" height="60"/><rect x="1000" y="740" width="44" height="60"/><rect x="1110" y="740" width="44" height="60"/><rect x="1240" y="740" width="44" height="60"/><rect x="1350" y="740" width="44" height="60"/></g>
+      <g transform="skewX(-30)"><rect x="660" y="652" width="200" height="38" fill="url(#pv)"/><rect x="900" y="652" width="200" height="38" fill="url(#pv)"/><rect x="1180" y="652" width="200" height="38" fill="url(#pv)"/><rect x="1420" y="652" width="180" height="38" fill="url(#pv)"/></g>
+    </g>
+    <rect width="1440" height="900" fill="#0d1a12" opacity=".22"/>
+  </svg>
+  <div class="frame">
+    <p class="big" aria-hidden="true">SOLAR</p>
+    <nav class="glass" aria-label="Main">
+      <span class="logo"><i></i>Talent Bridge</span>
+      <span class="links"><a href="#why">Why</a><a href="#programs">Programs</a><a href="#how">How it works</a><a href="#challenge">Challenge</a></span>
+      <a class="btn dark" href="#join">Get started</a>
+    </nav>
+    <div class="hbody">
+      <div>
+        <h1>Your next solar tech<br>is already trained.</h1>
+        <p>Philly programs graduate job-ready solar workers every season. We help small employers meet them, without the hiring risk.</p>
+        <a class="btn" href="#programs">Meet the talent ⚡</a>
+      </div>
+      <div class="stats">
+        <div class="stat glass"><b>4</b><span>Philly solar training programs</span></div>
+        <div class="stat glass"><b>OSHA-10</b><span>Safety training built in</span></div>
+        <div class="stat glass wide"><i></i>A liaison screens candidates for you</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="pad" id="why"><div class="wrap ed">
+  <div><span class="pill">Why employers wait</span><h2 style="margin-top:16px">Worried about hiring? We heard you.</h2><p class="lede">Small employers told us the same five things. Each one already has an answer.</p></div>
+  <div class="list">
+    <div class="li"><b>01</b><div><h3>“I didn’t know these programs existed.”</h3><p>Four Philly programs train solar workers right now, from teens to adults changing careers.</p></div></div>
+    <div class="li"><b>02</b><div><h3>“Will they have soft skills?”</h3><p>Programs teach career readiness, mentorship and professionalism, not just wiring.</p></div></div>
+    <div class="li"><b>03</b><div><h3>“I don’t have time to hire.”</h3><p>The liaison does the screening. You meet only the candidates who fit.</p></div></div>
+    <div class="li"><b>04</b><div><h3>“Hiring is a big risk.”</h3><p>Meet trainees on a short project or a site visit first. No commitment.</p></div></div>
+    <div class="li"><b>05</b><div><h3>“Insurance and paperwork?”</h3><p>Ask the liaison. Some programs offer paid training and year-round support that lighten the load.</p></div></div>
+  </div>
+</div></section>
+
+<section class="pad" id="programs" style="padding-top:0"><div class="wrap band">
+  <span class="pill">The talent</span>
+  <h2 style="margin-top:16px;max-width:16ch">Programs training Philly’s solar workforce.</h2>
+  <div class="cards">
+    <div class="pc glass"><h3>Find Your Power Solar Academy</h3><span class="who">Evening & weekend</span><ul><li>Entry-level solar skills</li><li>OSHA-10</li><li>Career readiness</li></ul></div>
+    <div class="pc glass"><h3>Job Corps Solar Academy</h3><span class="who">Ages 16–24</span><ul><li>Earn a stipend</li><li>GED or diploma</li><li>Wraparound support</li></ul></div>
+    <div class="pc glass"><h3>OIC Green Jobs Training</h3><span class="who">Adults ready to move fast</span><ul><li>Solar-focused training</li><li>Direct job connections</li></ul></div>
+    <div class="pc glass"><h3>PowerCorps PHL</h3><span class="who">Young adults</span><ul><li>Paid training</li><li>Mentorship</li><li>Year-round support</li></ul></div>
+  </div>
+  <p class="note" style="color:#dbe8d4;margin-top:14px">From public program listings, Dec 2026. Confirm current cohorts with each program.</p>
+</div></section>
+
+<section class="pad" id="how" style="padding-top:0"><div class="wrap">
+  <div class="ed" style="margin-bottom:28px"><div><span class="pill">Process</span><h2 style="margin-top:16px">How it works</h2></div><p class="lede" style="align-self:end">Four steps, and the liaison handles the legwork in between.</p></div>
+  <div class="steps">
+    <div class="st"><b>01</b><h3>Tell us what you need</h3><p>Role, start date and the soft skills your crew needs.</p></div>
+    <div class="st"><b>02</b><h3>The liaison matches</h3><p>We connect you with the program whose graduates fit.</p></div>
+    <div class="st"><b>03</b><h3>Meet them in action</h3><p>A site visit, short project or interview day.</p></div>
+    <div class="st"><b>04</b><h3>Hire with support</h3><p>Programs keep supporting graduates after they start.</p></div>
+  </div>
+</div></section>
+
+<section class="pad" id="challenge" style="padding-top:0"><div class="wrap chal">
+  <div><span class="pill">Start small</span><h2 style="margin-top:16px">Not ready to hire? Bring us a problem.</h2><p class="lede">Each quarter, an employer brings one real problem to a training cohort. Teams solve it and pitch. You see skills and soft skills in action, with no promise to hire.</p></div>
+  <div class="tcard">
+    <p class="lbl">QUARTERLY CHALLENGE · EXAMPLE</p>
+    <h3>“Cut our rooftop survey time in half.”</h3>
+    <p><b>You bring:</b> the problem and one afternoon to judge.</p>
+    <p><b>Trainees bring:</b> 3 weeks of teamwork and a 5-minute pitch.</p>
+    <p><b>Everyone gets:</b> real experience. Top teams get interviews.</p>
+  </div>
+</div></section>
+
+<section class="pad" id="join" style="padding-top:0"><div class="wrap ed">
+  <div><span class="pill">First step</span><h2 style="margin-top:16px">Take the first step.</h2><p class="lede">Tell us what you need. The partnership liaison follows up within a week.</p><p class="note">Prototype built at Philly GovJam 2026 for testing. Not an official program page yet.</p></div>
+  <div>
+    <form id="f">
+      <div class="row2"><label>Your name<input id="nm" required></label><label>Company<input id="co" required></label></div>
+      <label>Where do you want to start?<select id="ask"><option>Meet trained candidates</option><option>Host a quarterly challenge</option><option>Just learn more</option></select></label>
+      <label>What’s holding you back right now?<select id="block"><option>Didn’t know these programs existed</option><option>Not enough time to hire</option><option>Worried about soft skills</option><option>Insurance or paperwork</option><option>Nothing, I’m ready</option></select></label>
+      <label>Anything else?<textarea id="msg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Send to the liaison ⚡</button>
+    </form>
+    <div class="thanks" id="thanks" hidden><h3>Thanks, you’re on the list.</h3><p style="margin:6px 0 0">In the real version, the liaison reaches out within a week. Testing today? Tell the team what almost stopped you from filling this out.</p></div>
+  </div>
+</div></section>
+
+<footer class="pad"><div class="wrap">Philly Solar Talent Bridge · Concept prototype from Philly GovJam 2026</div></footer>
+
+<script>
+{
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();f.hidden=true;document.getElementById('thanks').hidden=false;});
+}
+</script>
+
+</body></html>
